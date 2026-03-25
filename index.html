@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Laura 💛 Johan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="background" id="background"></div>
+
+  <!-- Pantalla inicial -->
+  <div class="card" id="card">
+    <h1>🌼 Laura & Johan 🌼</h1>
+    <h2>#28</h2>
+
+    <p class="movies">
+      Nuestro amor es como una película:
+      <br>💛 "Siempre a tu lado"
+      <br>💛 "El diario de una pasión"
+      <br>💛 "Bajo la misma estrella"
+    </p>
+
+    <button onclick="abrirCarta()">Abrir carta 💌</button>
+  </div>
+
+  <!-- Carta -->
+  <div class="carta hidden" id="carta">
+    <h1>💛 PARA TI, LAURA 💛</h1>
+
+    <p>
+      Desde que llegaste a mi vida todo cambió.<br><br>
+      Eres mi felicidad, mi tranquilidad y mi todo 💛<br><br>
+      Te amo infinito 🌼
+    </p>
+
+    <h2>¿Quieres ser mi novia para siempre? 💍</h2>
+
+    <button onclick="acepto()">SÍ 💖</button>
+    <button onmouseover="moverNo(this)">NO 😢</button>
+
+    <br><br>
+    <button onclick="volver()">Regresar 🔙</button>
+  </div>
+
+  <!-- Pantalla final -->
+  <div id="final" class="hidden">
+    <h1>💛 ELLA ES MI NIÑA CONSENTIDA 💛</h1>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
